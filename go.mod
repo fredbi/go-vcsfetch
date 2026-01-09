@@ -7,7 +7,7 @@ require (
 	github.com/davecgh/go-spew v1.1.1
 	github.com/go-git/go-billy/v5 v5.7.0
 	github.com/go-git/go-git/v5 v5.16.4
-	github.com/go-openapi/testify/v2 v2.0.2
+	github.com/go-openapi/testify/v2 v2.1.8
 )
 
 require (
